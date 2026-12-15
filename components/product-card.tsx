@@ -12,7 +12,7 @@ export interface Product {
 }
 
 function splitTitle(title: string) {
-  const suffixes = ["Tablets", "Suspension", "Dry Syrup", "Syrup", "Capsules"]
+  const suffixes = ["Tablets", "Tablet", "Suspension", "Dry Syrup", "Syrup", "Capsules", "Capsule", "Powder"]
   for (const suffix of suffixes) {
     if (title.endsWith(suffix)) {
       const main = title.slice(0, -suffix.length).trim()
@@ -122,7 +122,7 @@ export function ProductCard({ title, description, icon: Icon, variant }: Product
         </div>
 
         {/* Spacer to align wave to bottom */}
-        <div className="flex-grow min-h-[6px] md:min-h-[16px]" />
+        <div className="flex-grow min-h-[4px] md:min-h-[8px]" />
 
         {/* Curved wave bottom section */}
         <div className="pointer-events-none relative h-5 xs:h-5.5 md:h-12">

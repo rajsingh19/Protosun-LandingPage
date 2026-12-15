@@ -70,11 +70,6 @@ export default function Page() {
                   title="Email"
                   value="protosunhealthcare@gmail.com"
                 />
-                <ContactInfoCard
-                  type="phone"
-                  title="Phone"
-                  value="+91 7905109467"
-                />
               </div>
 
               <div className="relative mt-8 md:mt-4 lg:mt-2 h-[180px] xs:h-[200px] md:h-[210px] lg:h-[135px] w-full max-w-[390px] lg:max-w-[340px] overflow-hidden rounded-[18px] xs:rounded-[20px] md:rounded-2xl select-none pointer-events-none">

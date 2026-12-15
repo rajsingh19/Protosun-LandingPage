@@ -1,3 +1,4 @@
+import { HeartPulse, Pill, Sprout, Tablets } from "lucide-react"
 import {
   BlisterPack,
   BottleSpoon,
@@ -33,6 +34,55 @@ const PRODUCTS: Product[] = [
     variant: "blue",
   },
   {
+    title: "Jollypod-50 CV Dry Syrup",
+    description:
+      "Cefpodoxime + Clavulanic Acid antibiotic dry syrup for managing susceptible bacterial infections as prescribed.",
+    icon: BottleCup,
+    variant: "blue",
+  },
+  {
+    title: "Jolifix-200 Tablets",
+    description:
+      "Cefixime 200 mg cephalosporin antibiotic tablets for treating susceptible bacterial infections under supervision.",
+    icon: BlisterPack,
+    variant: "blue",
+  },
+  {
+    title: "Jolifix-OF-200 Tablets",
+    description:
+      "Ofloxacin 200 mg fluoroquinolone antibiotic tablets for susceptible bacterial infections, used only as prescribed.",
+    icon: Tablets,
+    variant: "blue",
+  },
+  {
+    title: "Jolifix-50 Dry Syrup",
+    description:
+      "Cefixime 50 mg oral antibiotic dry syrup formulation for treating susceptible bacterial infections as prescribed.",
+    icon: BottleCup,
+    variant: "blue",
+  },
+  {
+    title: "Jolifix-M Syrup",
+    description:
+      "Ofloxacin + Metronidazole antimicrobial combination syrup prescribed for targeted bacterial and mixed infections.",
+    icon: BottleSpoon,
+    variant: "blue",
+  },
+  {
+    title: "Protohazma-LS Capsules",
+    description:
+      "Rabeprazole + Levosulpiride capsules for managing acid-related gastrointestinal disorders and associated symptoms.",
+    icon: Pill,
+    variant: "blue",
+  },
+  {
+    title: "Proto-Gold Capsules",
+    description:
+      "Ginseng, Lycopene, multivitamin & multimineral capsules formulated to support daily nutritional wellness.",
+    icon: HeartPulse,
+    variant: "blue",
+  },
+  {
     title: "Sunproliv Syrup",
     description:
       "Ayurvedic proprietary medicine formulated for liver disorders, indigestion, jaundice, and flatulence.",
@@ -65,6 +115,13 @@ const PRODUCTS: Product[] = [
     description:
       "Ayurvedic digestive and appetite-support syrup crafted for indigestion and overall digestive wellness.",
     icon: Stomach,
+    variant: "green",
+  },
+  {
+    title: "Protohazma-Plus Powder",
+    description:
+      "Herbal digestive wellness powder formulated to support healthy bowel regularity and digestive comfort.",
+    icon: Sprout,
     variant: "green",
   },
 ]

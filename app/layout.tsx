@@ -74,7 +74,6 @@ export default function RootLayout({
     "url": "https://protosunhealthcare.in/",
     "logo": "https://protosunhealthcare.in/protosun-logo.png",
     "email": "protosunhealthcare@gmail.com",
-    "telephone": "+91 7905109467",
     "founder": [
       {
         "@type": "Person",
